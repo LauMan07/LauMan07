@@ -1,16 +1,22 @@
-## Hi there 👋
+# Laurin W. – n8n- & Python-Automatisierung mit lokaler KI
 
-<!--
-**LauMan07/LauMan07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*I automate repetitive office work for small businesses in Germany, Austria and Switzerland – with n8n, Python and local AI.*
 
-Here are some ideas to get you started:
+## Über mich
+Ich mache eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung und baue nebenbei Automatisierungen mit n8n und Python. Mein Schwerpunkt: wiederkehrende Büroarbeit so automatisieren, dass sie ohne Cloud-KI auf dem eigenen Rechner oder Server läuft.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Was ich automatisiere
+- **E-Mails sortieren** → Anfragen, Rechnungen und Spam werden automatisch erkannt, wichtige Anfragen kommen sofort aufs Handy
+- **Rechnungen auslesen** → Betrag, Datum und Firma aus PDF-Rechnungen landen automatisch in Excel
+- **FAQ-Chatbot** → beantwortet Kundenfragen auf der Website anhand der eigenen Dokumente des Betriebs
+
+## Warum lokal
+n8n und das KI-Modell (Ollama) laufen auf dem eigenen Rechner oder Server. Kundendaten verlassen das Haus nicht, und es fallen keine laufenden Kosten für KI-APIs an.
+
+## Projekte
+| Projekt | Problem | Tech | Status |
+|---|---|---|---|
+| KI-E-Mail-Sortierer | Anfragen gehen zwischen Rechnungen und Werbung unter | n8n, Ollama, Python, Docker | in Arbeit |
+
+## Tech-Stack
+n8n · Python · Docker · Ollama · Git · GitHub Actions
