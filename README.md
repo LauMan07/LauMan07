@@ -11,12 +11,12 @@ Ich mache eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung und ba
 - **FAQ-Chatbot** → beantwortet Kundenfragen auf der Website anhand der eigenen Dokumente des Betriebs
 
 ## Warum lokal
-n8n und das KI-Modell (Ollama) laufen auf dem eigenen Rechner oder Server. Kundendaten verlassen das Haus nicht, und es fallen keine laufenden Kosten für KI-APIs an.
+n8n und das KI-Modell (Ollama) laufen auf dem eigenen Rechner oder Server. Der Inhalt der E-Mails und Dokumente geht an keine Cloud-KI, und es fallen keine laufenden Kosten für KI-APIs an.
 
 ## Projekte
 | Projekt | Problem | Tech | Status |
 |---|---|---|---|
-| KI-E-Mail-Sortierer | Anfragen gehen zwischen Rechnungen und Werbung unter | n8n, Ollama, Python, Docker | in Arbeit |
+| [KI-E-Mail-Sortierer](https://github.com/LauMan07/ki-email-sortierer) | Anfragen gehen zwischen Rechnungen und Werbung unter | n8n, Ollama, Python, Docker | fertig |
 
 ## Tech-Stack
 n8n · Python · Docker · Ollama · Git · GitHub Actions
